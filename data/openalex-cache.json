@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-11-30T09:59:43+00:00",
+  "checked_at": "2026-12-01T17:32:06+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -24,7 +24,7 @@
         },
         {
           "author": {
-            "id": "https://openalex.org/A5159773080",
+            "id": "https://openalex.org/A5158689196",
             "display_name": "Jianxing Liu",
             "type": null,
             "orcid": null,
@@ -1843,6 +1843,368 @@
       ]
     },
     {
+      "id": "https://openalex.org/W7106822126",
+      "title": "NL-Debugging: Exploiting Natural Language as an Intermediate Representation for Code Debugging",
+      "doi": "https://doi.org/10.48448/8c58-9k20",
+      "publication_year": 2025,
+      "publication_date": "2025-10-10",
+      "type": "other",
+      "authorships": [
+        {
+          "author": {
+            "id": null,
+            "display_name": "Association for Computational Linguistics 2025",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Association for Computational Linguistics 2025"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Chen, Jizheng",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Chen, Jizheng"
+        },
+        {
+          "author": {
+            "id": "https://openalex.org/A5012370987",
+            "display_name": "Xinyi Dai",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3351-5401",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3351-5401"
+            ]
+          },
+          "raw_author_name": "Dai, Xinyi"
+        },
+        {
+          "author": {
+            "id": "https://openalex.org/A5074618552",
+            "display_name": "Kounianhua Du",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2611-5055",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2611-5055"
+            ]
+          },
+          "raw_author_name": "Du, Kounianhua"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Li, Qingyao",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Li, Qingyao"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Liu, Weiwen",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Liu, Weiwen"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Tang, Ruiming",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Tang, Ruiming"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Wang, Yasheng",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Wang, Yasheng"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Yu, Yong",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Yu, Yong"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Zhang, Weiming",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Zhang, Weiming"
+        },
+        {
+          "author": {
+            "id": "https://openalex.org/A5090720315",
+            "display_name": "Weinan Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0127-2425",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0127-2425"
+            ]
+          },
+          "raw_author_name": "Zhang, Weinan"
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.48448/8c58-9k20",
+        "doi": "https://doi.org/10.48448/8c58-9k20",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.48448/8c58-9k20",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S7407053148",
+          "display_name": "Underline Science Inc.",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Audiovisual"
+      },
+      "locations": [
+        {
+          "id": "doi:10.48448/8c58-9k20",
+          "doi": "https://doi.org/10.48448/8c58-9k20",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.48448/8c58-9k20",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S7407053148",
+            "display_name": "Underline Science Inc.",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Audiovisual"
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W7106851112",
+      "title": "RethinkMCTS: Refining Erroneous Thoughts in Monte Carlo Tree Search for Code Generation",
+      "doi": "https://doi.org/10.48448/asfj-k143",
+      "publication_year": 2025,
+      "publication_date": "2025-10-10",
+      "type": "other",
+      "authorships": [
+        {
+          "author": {
+            "id": null,
+            "display_name": "Association for Computational Linguistics 2025",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Association for Computational Linguistics 2025"
+        },
+        {
+          "author": {
+            "id": "https://openalex.org/A5012370987",
+            "display_name": "Xinyi Dai",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3351-5401",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3351-5401"
+            ]
+          },
+          "raw_author_name": "Dai, Xinyi"
+        },
+        {
+          "author": {
+            "id": "https://openalex.org/A5074618552",
+            "display_name": "Kounianhua Du",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2611-5055",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2611-5055"
+            ]
+          },
+          "raw_author_name": "Du, Kounianhua"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Li, Qingyao",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Li, Qingyao"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Liu, Weiwen",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Liu, Weiwen"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Tang, Ruiming",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Tang, Ruiming"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Wang, Yasheng",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Wang, Yasheng"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Xia, Wei",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Xia, Wei"
+        },
+        {
+          "author": {
+            "id": null,
+            "display_name": "Yu, Yong",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "raw_author_name": "Yu, Yong"
+        },
+        {
+          "author": {
+            "id": "https://openalex.org/A5090720315",
+            "display_name": "Weinan Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0127-2425",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0127-2425"
+            ]
+          },
+          "raw_author_name": "Zhang, Weinan"
+        }
+      ],
+      "primary_location": {
+        "id": "doi:10.48448/asfj-k143",
+        "doi": "https://doi.org/10.48448/asfj-k143",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.48448/asfj-k143",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S7407053148",
+          "display_name": "Underline Science Inc.",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": null,
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Audiovisual"
+      },
+      "locations": [
+        {
+          "id": "doi:10.48448/asfj-k143",
+          "doi": "https://doi.org/10.48448/asfj-k143",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.48448/asfj-k143",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S7407053148",
+            "display_name": "Underline Science Inc.",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": null,
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": null,
+          "raw_type": "Audiovisual"
+        }
+      ]
+    },
+    {
       "id": "https://openalex.org/W4414877003",
       "title": "MobileUse: A GUI Agent with Hierarchical Reflection for Autonomous Mobile Operation",
       "doi": "https://doi.org/10.48550/arxiv.2507.16853",
@@ -2469,11 +2831,13 @@
         },
         {
           "author": {
-            "id": "https://openalex.org/A5106266875",
+            "id": "https://openalex.org/A5125928066",
             "display_name": "Congmin Zheng",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0009-0006-5821-154X",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-5821-154X"
+            ]
           },
           "raw_author_name": "Congmin Zheng"
         },
@@ -5844,21 +6208,6 @@
           "is_published": false,
           "raw_source_name": null,
           "raw_type": "text"
-        },
-        {
-          "id": "mag:3108205378",
-          "doi": null,
-          "is_oa": false,
-          "landing_page_url": "https://arxiv.org/abs/2011.12683",
-          "pdf_url": null,
-          "source": null,
-          "license": null,
-          "license_id": null,
-          "version": "submittedVersion",
-          "is_accepted": false,
-          "is_published": false,
-          "raw_source_name": "arXiv (Cornell University)",
-          "raw_type": null
         }
       ]
     },
@@ -5941,8 +6290,10 @@
             "id": "https://openalex.org/A5111193677",
             "display_name": "Quan Gan",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0009-0002-0986-457X",
+            "observed_orcids": [
+              "https://orcid.org/0009-0002-0986-457X"
+            ]
           },
           "raw_author_name": "Quan Gan"
         },
