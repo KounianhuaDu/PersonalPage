@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-01T17:32:06+00:00",
+  "checked_at": "2026-12-02T22:51:10+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -5381,11 +5381,13 @@
         },
         {
           "author": {
-            "id": null,
-            "display_name": "Chen, Jizheng",
+            "id": "https://openalex.org/A5027598868",
+            "display_name": "Jizheng Chen",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0009-0003-3509-4537",
+            "observed_orcids": [
+              "https://orcid.org/0009-0003-3509-4537"
+            ]
           },
           "raw_author_name": "Chen, Jizheng"
         },
