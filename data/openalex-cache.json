@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-06T08:58:55+00:00",
+  "checked_at": "2026-12-07T09:58:31+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -1137,7 +1137,7 @@
           "issn": [
             "0736-587X"
           ],
-          "is_oa": false,
+          "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
           "is_suspected_hijacked": false,
@@ -1172,7 +1172,7 @@
             "issn": [
               "0736-587X"
             ],
-            "is_oa": false,
+            "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
             "is_suspected_hijacked": false,
@@ -2783,7 +2783,7 @@
           "display_name": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
           "issn_l": null,
           "issn": null,
-          "is_oa": false,
+          "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
           "is_suspected_hijacked": false,
@@ -2818,7 +2818,7 @@
             "display_name": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
             "issn_l": null,
             "issn": null,
-            "is_oa": false,
+            "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
             "is_suspected_hijacked": false,
@@ -3181,7 +3181,7 @@
           "issn": [
             "0736-587X"
           ],
-          "is_oa": false,
+          "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
           "is_suspected_hijacked": false,
@@ -3216,7 +3216,7 @@
             "issn": [
               "0736-587X"
             ],
-            "is_oa": false,
+            "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
             "is_suspected_hijacked": false,
@@ -3572,7 +3572,7 @@
           "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
           "issn_l": null,
           "issn": null,
-          "is_oa": false,
+          "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
           "is_suspected_hijacked": false,
@@ -3607,7 +3607,7 @@
             "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
             "issn_l": null,
             "issn": null,
-            "is_oa": false,
+            "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
             "is_suspected_hijacked": false,
@@ -3804,7 +3804,7 @@
           "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
           "issn_l": null,
           "issn": null,
-          "is_oa": false,
+          "is_oa": true,
           "is_in_doaj": false,
           "is_core": false,
           "is_suspected_hijacked": false,
@@ -3839,7 +3839,7 @@
             "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
             "issn_l": null,
             "issn": null,
-            "is_oa": false,
+            "is_oa": true,
             "is_in_doaj": false,
             "is_core": false,
             "is_suspected_hijacked": false,
