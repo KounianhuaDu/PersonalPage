@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T15:28:56+00:00",
+  "checked_at": "2026-12-11T16:35:36+00:00",
   "publications": [
     {
       "id": "multievoskills",
@@ -375,7 +375,6 @@
       "published": true,
       "category": "agents",
       "openalex_ids": [
-        "W4407759454",
         "W4412887970"
       ]
     },
