@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-11T16:35:36+00:00",
+  "checked_at": "2026-12-12T15:41:30+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -3939,7 +3939,7 @@
           "doi": null,
           "is_oa": true,
           "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3994410d63ec68ce9a66011a34c9a2c4-Abstract-Conference.html",
-          "pdf_url": null,
+          "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3994410d63ec68ce9a66011a34c9a2c4-Paper-Conference.pdf",
           "source": {
             "id": "https://openalex.org/S4363606243",
             "display_name": "neural information processing systems",
@@ -3965,8 +3965,8 @@
             ],
             "type": "conference"
           },
-          "license": null,
-          "license_id": null,
+          "license": "cc-by",
+          "license_id": "https://openalex.org/licenses/cc-by",
           "version": "publishedVersion",
           "is_accepted": true,
           "is_published": true,
