@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-14T15:52:31+00:00",
+  "checked_at": "2026-12-15T20:27:01+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -973,7 +973,8 @@
           "display_name": "Adaptive Agents and Multi-Agents Systems",
           "issn_l": "1548-8403",
           "issn": [
-            "1548-8403"
+            "1548-8403",
+            "1558-2914"
           ],
           "is_oa": false,
           "is_in_doaj": false,
@@ -1008,7 +1009,8 @@
             "display_name": "Adaptive Agents and Multi-Agents Systems",
             "issn_l": "1548-8403",
             "issn": [
-              "1548-8403"
+              "1548-8403",
+              "1558-2914"
             ],
             "is_oa": false,
             "is_in_doaj": false,
