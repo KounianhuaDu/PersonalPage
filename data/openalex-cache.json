@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-18T06:47:58+00:00",
+  "checked_at": "2026-12-19T06:31:36+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -5844,7 +5844,7 @@
         {
           "author": {
             "id": "https://openalex.org/A5085016531",
-            "display_name": "David Wipf",
+            "display_name": "David Paul Wipf",
             "type": null,
             "orcid": "https://orcid.org/0000-0002-2768-4540",
             "observed_orcids": [
@@ -6276,7 +6276,7 @@
         {
           "author": {
             "id": "https://openalex.org/A5085016531",
-            "display_name": "David Wipf",
+            "display_name": "David Paul Wipf",
             "type": null,
             "orcid": "https://orcid.org/0000-0002-2768-4540",
             "observed_orcids": [
