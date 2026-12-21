@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-20T06:39:54+00:00",
+  "checked_at": "2026-12-21T07:25:09+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -6071,7 +6071,8 @@
             "norway-2",
             "poland-140",
             "russia-white-list-1",
-            "vabb-shw"
+            "vabb-shw",
+            "xinrui-top"
           ],
           "host_organization": "https://openalex.org/P4310319798",
           "host_organization_name": "Association for Computing Machinery",
@@ -6121,7 +6122,8 @@
               "norway-2",
               "poland-140",
               "russia-white-list-1",
-              "vabb-shw"
+              "vabb-shw",
+              "xinrui-top"
             ],
             "host_organization": "https://openalex.org/P4310319798",
             "host_organization_name": "Association for Computing Machinery",
