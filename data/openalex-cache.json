@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-22T07:38:45+00:00",
+  "checked_at": "2026-12-23T07:24:59+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -4462,11 +4462,13 @@
         },
         {
           "author": {
-            "id": "https://openalex.org/A5166009536",
+            "id": "https://openalex.org/A5036057873",
             "display_name": "Jianghao Lin",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0002-8953-3203",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8953-3203"
+            ]
           },
           "raw_author_name": "Lin, Jianghao"
         }
@@ -4786,11 +4788,13 @@
         },
         {
           "author": {
-            "id": "https://openalex.org/A5166005883",
+            "id": "https://openalex.org/A5041791979",
             "display_name": "Wei Xia",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0003-2544-775X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2544-775X"
+            ]
           },
           "raw_author_name": "Xia, Wei"
         },
@@ -4944,11 +4948,13 @@
         },
         {
           "author": {
-            "id": "https://openalex.org/A5166006305",
+            "id": "https://openalex.org/A5027598868",
             "display_name": "Jizheng Chen",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0009-0003-3509-4537",
+            "observed_orcids": [
+              "https://orcid.org/0009-0003-3509-4537"
+            ]
           },
           "raw_author_name": "Chen, Jizheng"
         },
@@ -4978,11 +4984,13 @@
         },
         {
           "author": {
-            "id": "https://openalex.org/A5101331836",
+            "id": "https://openalex.org/A5100427434",
             "display_name": "Bo Chen",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0003-3750-2533",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3750-2533"
+            ]
           },
           "raw_author_name": "Chen, Bo"
         },
