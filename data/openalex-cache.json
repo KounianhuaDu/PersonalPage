@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-23T07:24:59+00:00",
+  "checked_at": "2026-12-24T07:31:44+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -895,9 +895,8 @@
             "id": "https://openalex.org/A5100654154",
             "display_name": "Wei Xia",
             "type": null,
-            "orcid": "https://orcid.org/0000-0002-8778-7453",
+            "orcid": "https://orcid.org/0000-0003-3157-6988",
             "observed_orcids": [
-              "https://orcid.org/0000-0002-8778-7453",
               "https://orcid.org/0000-0003-3157-6988"
             ]
           },
@@ -3315,9 +3314,8 @@
             "id": "https://openalex.org/A5100654154",
             "display_name": "Wei Xia",
             "type": null,
-            "orcid": "https://orcid.org/0000-0002-8778-7453",
+            "orcid": "https://orcid.org/0000-0003-3157-6988",
             "observed_orcids": [
-              "https://orcid.org/0000-0002-8778-7453",
               "https://orcid.org/0000-0003-3157-6988"
             ]
           },
@@ -5395,9 +5393,8 @@
             "id": "https://openalex.org/A5100654154",
             "display_name": "Wei Xia",
             "type": null,
-            "orcid": "https://orcid.org/0000-0002-8778-7453",
+            "orcid": "https://orcid.org/0000-0003-3157-6988",
             "observed_orcids": [
-              "https://orcid.org/0000-0002-8778-7453",
               "https://orcid.org/0000-0003-3157-6988"
             ]
           },
