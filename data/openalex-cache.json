@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-24T07:31:44+00:00",
+  "checked_at": "2026-12-25T07:46:01+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -591,7 +591,7 @@
         "pdf_url": null,
         "source": {
           "id": "https://openalex.org/S106296714",
-          "display_name": "Lecture notes in computer science",
+          "display_name": "Lecture Notes in Computer Science",
           "issn_l": "0302-9743",
           "issn": [
             "0302-9743",
@@ -637,7 +637,7 @@
           "pdf_url": null,
           "source": {
             "id": "https://openalex.org/S106296714",
-            "display_name": "Lecture notes in computer science",
+            "display_name": "Lecture Notes in Computer Science",
             "issn_l": "0302-9743",
             "issn": [
               "0302-9743",

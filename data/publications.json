@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T07:31:44+00:00",
+  "checked_at": "2026-12-25T07:46:01+00:00",
   "publications": [
     {
       "id": "multievoskills",
@@ -84,7 +84,7 @@
       ],
       "year": 2026,
       "date": "2026-09-07",
-      "venue": "Lecture notes in computer science",
+      "venue": "Lecture Notes in Computer Science",
       "url": "https://doi.org/10.1007/978-3-032-37670-1_33",
       "published": true,
       "category": "graphs",
