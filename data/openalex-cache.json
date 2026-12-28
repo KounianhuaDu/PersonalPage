@@ -1,6 +1,6 @@
 {
   "author_id": "A5074618552",
-  "checked_at": "2026-12-27T07:25:28+00:00",
+  "checked_at": "2026-12-28T08:22:06+00:00",
   "works": [
     {
       "id": "https://openalex.org/W7223982684",
@@ -1292,11 +1292,13 @@
         },
         {
           "author": {
-            "id": "https://openalex.org/A5160104001",
+            "id": "https://openalex.org/A5101500385",
             "display_name": "Weiwen Liu",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0002-9148-3997",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9148-3997"
+            ]
           },
           "raw_author_name": "Weiwen Liu"
         },
@@ -5402,11 +5404,13 @@
         },
         {
           "author": {
-            "id": "https://openalex.org/A5115592503",
+            "id": "https://openalex.org/A5072845284",
             "display_name": "Yasheng Wang",
             "type": null,
-            "orcid": null,
-            "observed_orcids": []
+            "orcid": "https://orcid.org/0000-0002-3221-0470",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3221-0470"
+            ]
           },
           "raw_author_name": "Wang, Yasheng"
         },
